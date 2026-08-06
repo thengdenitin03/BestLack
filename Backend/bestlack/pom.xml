@@ -58,6 +58,7 @@
 		<dependency>
 			<groupId>org.testcontainers</groupId>
 			<artifactId>postgresql</artifactId>
+			<version>1.21.3</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
@@ -75,10 +76,6 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-security</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
 		<dependency>
 			<groupId>org.flywaydb</groupId>
@@ -184,7 +181,7 @@
 					</dependency>
 				</dependencies>
 				<configuration>
-					<jvmTarget>1.8</jvmTarget>
+					<jvmTarget>21</jvmTarget>
 					<compilerPlugins>
 						<plugin>lombok</plugin>
 					</compilerPlugins>
@@ -239,7 +236,11 @@
 						</goals>
 					</execution>
 				</executions>
-			</plugin>
+                <configuration>
+                    <source>21</source>
+                    <target>21</target>
+                </configuration>
+            </plugin>
 		</plugins>
 	</build>
 
